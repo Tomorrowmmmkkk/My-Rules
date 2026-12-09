@@ -50,7 +50,7 @@ def main() -> None:
         return any(".".join(parts[i:]) in exclude_suffix for i in range(len(parts)))
 
     filtered = [line for line in base_lines if not is_excluded(line)]
-    with open("geolocation-!cn-filtered.txt", "w", encoding="utf-8") as f:
+    with open("geolocation-!cn-filtered.list", "w", encoding="utf-8") as f:
         f.write("\n".join(filtered) + "\n")
     print(f"Original: {len(base_lines)}, Filtered: {len(filtered)}")
 
