@@ -2,8 +2,8 @@ name: Update Filtered Geosite Rules
 
 on:
   schedule:
-    - cron: "0 22 * * *" # 每天 UTC 22:00（北京时间 06:00）自动执行
-  workflow_dispatch:     # 支持手动点击立即运行
+    - cron: "0 22 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -33,12 +33,12 @@ jobs:
           curl -sL "$URL" -o mihomo.gz
           gunzip mihomo.gz
           chmod +x mihomo
-          ./mihomo convert-ruleset domain text geolocation-!cn-filtered.txt geolocation-!cn-filtered.mrs
-          rm -f mihomo geolocation-!cn-filtered.txt
+          ./mihomo convert-ruleset domain text geolocation-!cn-filtered.list geolocation-!cn-filtered.mrs
+          rm -f mihomo
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add geolocation-!cn-filtered.mrs
-          git diff --staged --quiet || (git commit -m "chore: update geolocation-!cn-filtered.mrs" && git push)
+          git add geolocation-!cn-filtered.mrs geolocation-!cn-filtered.list
+          git diff --staged --quiet || (git commit -m "chore: update geolocation-!cn-filtered" && git push)
