@@ -151,7 +151,12 @@ jobs:
       - name: Commit updated rules
         shell: bash
         run: |
-          git add cn-ipv4-only.list cn-ipv4-only.mrs cn-ipv4-all-exact-dedup.list cn-ipv4-merged.list cn-ipv4-merged.mrs google-ipv4.mrs merged-ads.mrs
+                    cp cn-ipv4-only.list cn-ipv4-only.txt
+          cp cn-ipv4-all-exact-dedup.list cn-ipv4-all-exact-dedup.txt
+          cp cn-ipv4-merged.list cn-ipv4-merged.txt
+          cp google-ipv4.list google-ipv4.txt
+          cp merged-canonical.txt merged-ads.txt
+          git add cn-ipv4-only.list cn-ipv4-only.txt cn-ipv4-only.mrs cn-ipv4-all-exact-dedup.list cn-ipv4-all-exact-dedup.txt cn-ipv4-merged.list cn-ipv4-merged.txt cn-ipv4-merged.mrs google-ipv4.txt google-ipv4.mrs merged-ads.txt merged-ads.mrs
 
           if git diff --cached --quiet; then
             echo "No rule changes"
