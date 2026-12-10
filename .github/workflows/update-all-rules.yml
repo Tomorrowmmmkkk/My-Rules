@@ -151,7 +151,7 @@ jobs:
       - name: Commit updated rules
         shell: bash
         run: |
-                    cp cn-ipv4-only.list cn-ipv4-only.txt
+          cp cn-ipv4-only.list cn-ipv4-only.txt
           cp cn-ipv4-all-exact-dedup.list cn-ipv4-all-exact-dedup.txt
           cp cn-ipv4-merged.list cn-ipv4-merged.txt
           cp google-ipv4.list google-ipv4.txt
