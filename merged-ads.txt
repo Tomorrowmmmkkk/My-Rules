@@ -5721,6 +5721,7 @@
 +.pg-ad-b1.nosdn.127.net
 +.pgapi.ksmobile.com
 +.pgdt.gtimg.cn
++.pglstatp-toutiao.com
 +.ph-log-emagzal.lazada.com
 +.phbyrmvjn.icu
 +.phpstat.cntcm.com.cn
@@ -8426,6 +8427,7 @@ ad-splash-tracking.hktvmall.com
 ad-splash.hktvmall.com
 ad.doubleclick.net
 ad.hpplay.cn
+ad.nbxskeji.com
 ad.player.baidu.com
 ad.shenshiads.com
 ad4.sina.com.cn
@@ -8537,7 +8539,9 @@ business-api.tiktok.com
 c.bidtoolads.com
 c.etoolads.cn
 c.evidon.com
+c.gdt.qq.com
 c2.gdt.qq.com
+c3.gdt.qq.com
 canvas-cdn.gdt.qq.com
 catalog.fjwhcbsh.com
 ccc-x.jd.com
@@ -8721,7 +8725,6 @@ pangolin-sdk-toutiao-b.com
 pay.sboot.cn
 pcdn.yximgs.com
 pgdt.ugdtimg.com
-pglstatp-toutiao.com
 pica-a-display.diwodiwo.xyz
 pica-ad-api.diwodiwo.xyz
 pin.hpplay.cn
@@ -8734,6 +8737,7 @@ public.gdtimg.com
 q.i.gdt.qq.com
 qcwx.medproad.com
 qzs.gdtimg.com
+report.shunchangzhixing.com
 res.hubcloud.com.cn
 res1.applovin.com
 res1.hubcloud.com.cn
@@ -8755,6 +8759,7 @@ saas.hpplay.cn
 samsung-com.112.2o7.net
 samsungads.com
 scs.openspeech.cn
+sdk-adx.shanghailingye.cn
 sdk.1rtb.net
 sdk.ad.smaato.net
 sdk.adx.adwangmai.com
@@ -8770,6 +8775,7 @@ sdkauth.hpplay.cn
 sdkconfig.ad.intl.xiaomi.com
 sdkconfig.ad.xiaomi.com
 sdkconfig.play.aiseet.atianqi.com
+sdkg.fancyapi.com
 sdklog.zhangyuyidong.cn
 sdkreport.e.qq.com
 sdktmp.hubcloud.com.cn
@@ -8778,6 +8784,7 @@ securemetrics.apple.com
 securepubads.g.doubleclick.net
 sf16-static.i18n-pglstatp.com
 sf3-fe-tos.pglstatp-toutiao.com
+sf6-fe-tos.pglstatp-toutiao.com
 shihuo-new.log.shihuocdn.cn
 shihuo.log.shihuocdn.cn
 shouji.sogou.com
@@ -8789,6 +8796,7 @@ ssp.cloooud.com
 staging-notify.sec.miui.com
 stat.y.qq.com
 static.ads-twitter.com
+static.fancyapi.com
 stats.wp.com
 statsigapi.net
 success.ctobsnssdk.com
@@ -8814,6 +8822,7 @@ test.ad.xiaomi.com
 test.e.ad.xiaomi.com
 tk.anythinktech.com
 tk.statisticslinks.com
+tm.sigmob.cn
 tnc3-aliec1.toutiaoapi.com
 tnc3-alisc1.bytedance.com
 tobapplog.ctobsnssdk.com
@@ -8826,24 +8835,29 @@ tracelog-debug.aiclk.com
 tracelog-debug.yunxish.com
 tracker.ai.xiaomi.com
 tracking.rus.miui.com
+tstatic.66mobi.com
 tvapp.hpplay.cn
 tytx.m.cn.miaozhen.com
 udc.yahoo.com
 udcm.yahoo.com
 uedas.qidian.com
+ulog-sdk.ksapisrv.com
 ulogs.umeng.com
 ulogs.umengcloud.com
 umini.shujupie.com
+union.eff.qq.com
 update0.aiclk.com
 us.l.qq.com
 usr-api.aiclk.com
 utoken.umeng.com
 v.adintl.cn
 v.adx.hubcloud.com.cn
+v.gdt.qq.com
 v2.gdt.qq.com
 v2.reachmax.cn
 v2mi.gdt.qq.com
 v3.gdt.qq.com
+v3mi.gdt.qq.com
 vd6.l.qq.com
 vi.l.qq.com
 vipauth.hpplay.cn
