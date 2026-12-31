@@ -1959,6 +1959,7 @@
 +.applezh.com
 +.applf.com
 +.applfe.com
++.applicationinsights.azure.com
 +.applicationinsights.io
 +.applicationinsights.net
 +.applle.com
@@ -9721,7 +9722,6 @@
 +.imtintl.com
 +.imzog.com
 +.in-bank.ru
-+.in.applicationinsights.azure.com
 +.inaporn.com
 +.inasian.club
 +.inbox.ru
@@ -9813,6 +9813,7 @@
 +.instawank.com
 +.instituteofwar.org
 +.insuyo.xyz
++.int-azure-api.net
 +.intc.com
 +.integral7.com
 +.intel-research.net
@@ -13082,6 +13083,7 @@
 +.namethatporn.com
 +.namethatpornad.com
 +.nan-net.com
++.nano.org
 +.nantobank.co.jp
 +.naoconto.com
 +.napiszex.com
@@ -17381,6 +17383,7 @@
 +.starlink.com
 +.starott.com
 +.starplus.com
++.starrails.com
 +.starship-ent.com
 +.starsze.icu
 +.start.com
@@ -18705,6 +18708,7 @@
 +.usj.co.jp
 +.usocial.pro
 +.utdstc.com
++.utopia.cool
 +.uug22.com
 +.uug23.com
 +.uug25.com
@@ -19345,6 +19349,7 @@
 +.vmwservices.com
 +.vmwxw.com
 +.vnanchoi.ca
++.vneshtbank.ru
 +.vnware.net
 +.voa.gov
 +.voaafaanoromoo.com
@@ -19943,6 +19948,7 @@
 +.wimpmusic.com
 +.windows
 +.windows-int.net
++.windows-ppe.net
 +.windows.com
 +.windows.net
 +.windows.nl
@@ -21294,7 +21300,6 @@ courses.myecnu.org
 crl.versign.net
 databank.worldbank.org
 datarouter.apps.netherrealm.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 deribit.cdn.prismic.io
 deutschewelle.h-cdn.com
@@ -21319,7 +21324,6 @@ informer.yandex.ru
 licdn.cn.cdn20.com
 link.theplatform.com
 live-patreon-marketing.pantheonsite.io
-live.applicationinsights.azure.com
 log.strm.yandex.ru
 loyalnost-adv.ozon.ru
 marketing-info.wildberries.ru
